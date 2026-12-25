@@ -4,7 +4,7 @@
 
 **No-show recovery for appointment clinics.** Slotwise predicts which bookings will be missed, plans smarter reminders and refills cancelled slots from the waitlist in one click.
 
-**Live demo: https://slotwise.vercel.app** (no sign-up)
+**Live demo: https://slotwise-akshaj.vercel.app** (no sign-up)
 
 Built by [Akshaj V Nair](https://akshajvnair.vercel.app) · [![GitHub](https://img.shields.io/badge/GitHub-akx--vishnu-181717?logo=github)](https://github.com/akx-vishnu) [akx-vishnu](https://github.com/akx-vishnu) · **[Hire me / work with me](https://akshajvnair.vercel.app)**
 

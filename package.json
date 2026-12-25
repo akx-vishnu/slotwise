@@ -6,7 +6,7 @@
   "type": "module",
   "license": "MIT",
   "author": "Akshaj V Nair",
-  "homepage": "https://slotwise.vercel.app",
+  "homepage": "https://slotwise-akshaj.vercel.app",
   "repository": { "type": "git", "url": "git+https://github.com/akx-vishnu/slotwise.git" },
   "keywords": ["no-show", "appointments", "clinic", "scheduling", "waitlist", "healthcare"],
   "engines": { "node": ">=20" },
