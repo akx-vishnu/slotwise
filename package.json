@@ -1,0 +1,34 @@
+{
+  "name": "slotwise",
+  "version": "1.0.0",
+  "description": "No-show recovery for appointment clinics: explainable no-show risk, smart reminders and one-click waitlist backfill",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Akshaj V Nair",
+  "homepage": "https://slotwise.vercel.app",
+  "repository": { "type": "git", "url": "git+https://github.com/akx-vishnu/slotwise.git" },
+  "keywords": ["no-show", "appointments", "clinic", "scheduling", "waitlist", "healthcare"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint src api tests",
+    "test": "vitest run"
+  },
+  "dependencies": { "react": "^19.3.1", "react-dom": "^19.3.1" },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
